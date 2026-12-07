@@ -1,0 +1,24 @@
+{
+  "accessed": "2026-12-07",
+  "note": "Кадры телевизионного сюжета РЕН-ТВ используются как исследуемый материал. Авторство изображений не приписывается автору статьи. Файлы сохранены без преобразования.",
+  "files": [
+    {
+      "path": "article/figures/main-frame.jpg",
+      "source": "https://vimana.su/upload/image/kriptograf_pismo.jpg",
+      "sha256": "042ae26cfb3228a813911153e5e3abb11b3bae983639daff774721cd7c8d4ce3",
+      "bytes": 16804
+    },
+    {
+      "path": "article/figures/additional-frame.jpg",
+      "source": "https://vimana.su/upload/image/kriptograf_pismo2.jpg",
+      "sha256": "b3ec04588a7c5943ebd893ce6bdc7b4d4c61bb95e5691d83eccae336f65a3dc6",
+      "bytes": 22730
+    },
+    {
+      "path": "article/figures/user-screenshot.webp",
+      "source": "Предоставлено Сергеем Штейнером в ходе исследования",
+      "sha256": "c3633a4fb78c77a5d6b146943eada4edf3f93cf7d5cf1cd961a8a44eaa7a53e9",
+      "bytes": 54254
+    }
+  ]
+}

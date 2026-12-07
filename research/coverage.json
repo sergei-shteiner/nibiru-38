@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-07",
+  "interpretation": "Покрытие фактически полученного материала; нулевая очередь обхода не означает полноты исторически существовавших комментариев.",
+  "youtube": [
+    {
+      "video_id": "RirqnBUQTEU",
+      "url": "https://www.youtube.com/watch?v=RirqnBUQTEU",
+      "interface_counter": 1571,
+      "retrieved_unique_comments_and_replies": 1291,
+      "top_level": 1120,
+      "replies": 171,
+      "reply_level_histogram": {
+        "0": 1120,
+        "1": 154,
+        "2": 14,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "counter_minus_retrieved": 280,
+      "retrieval_runs": [
+        {
+          "sort": "newest",
+          "recorded_calls": 122,
+          "recorded_unique_comments": 1291,
+          "remaining_queue": 0,
+          "failed_requests": 0
+        },
+        {
+          "sort": "top",
+          "recorded_calls": 83,
+          "recorded_unique_comments": 1291,
+          "remaining_queue": 0,
+          "failed_requests": 0
+        }
+      ],
+      "corpus_filename": "RirqnBUQTEU.combined_comments.json",
+      "corpus_sha256": "70b77874d915cca37bef92b1dec6d9d8ca2862a1dd87cb396a43a2b5f306ffc9",
+      "corpus_published": false
+    },
+    {
+      "video_id": "ilF5AAf41s0",
+      "url": "https://www.youtube.com/watch?v=ilF5AAf41s0",
+      "interface_counter": 58,
+      "retrieved_unique_comments_and_replies": 58,
+      "top_level": 43,
+      "replies": 15,
+      "reply_level_histogram": {
+        "0": 43,
+        "1": 10,
+        "2": 3,
+        "3": 2
+      },
+      "counter_minus_retrieved": 0,
+      "retrieval_runs": [
+        {
+          "sort": "newest",
+          "recorded_calls": 9,
+          "recorded_unique_comments": 58,
+          "remaining_queue": 0,
+          "failed_requests": 0
+        }
+      ],
+      "corpus_filename": "ilF5AAf41s0.all_comments.json",
+      "corpus_sha256": "aee35d70fe897dbe51aa7ee5386b293187369949a92a3b99f5f474ff16457baa",
+      "corpus_published": false
+    }
+  ],
+  "discussiya": {
+    "source_id": 8,
+    "interface_counter": 1938,
+    "retrieved_unique_comment_ids": 1326,
+    "counter_minus_retrieved": 612,
+    "deduplication": "Уникальные числовые id=\"comment-N\"; объединение множеств по всем перечисленным HTML-файлам.",
+    "files_in_union_order": [
+      {
+        "filename": "discussiya_april2010.html",
+        "unique_comment_ids_in_file": 431,
+        "new_ids_in_this_order": 431
+      },
+      {
+        "filename": "discussiya_main201007.html",
+        "unique_comment_ids_in_file": 38,
+        "new_ids_in_this_order": 38
+      },
+      {
+        "filename": "discussiya_2022.html",
+        "unique_comment_ids_in_file": 37,
+        "new_ids_in_this_order": 37
+      },
+      {
+        "filename": "discussiya_page10.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page24.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page25.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page26.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page27.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page28.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page29.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page30.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page31.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page32.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page33.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page34.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page35.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page36.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page37.html",
+        "unique_comment_ids_in_file": 51,
+        "new_ids_in_this_order": 51
+      },
+      {
+        "filename": "discussiya_page38.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 50
+      },
+      {
+        "filename": "discussiya_page7.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 0
+      },
+      {
+        "filename": "discussiya_page8.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 0
+      },
+      {
+        "filename": "discussiya_page9.html",
+        "unique_comment_ids_in_file": 50,
+        "new_ids_in_this_order": 19
+      }
+    ],
+    "comment_bodies_published": false
+  },
+  "other_discussions": [
+    {
+      "source_id": 3,
+      "reported_counter": 139,
+      "note": "Видимая ветка проверена; счётчик включает недоступные или удалённые сообщения, поэтому 139 не обозначает число прочитанных непустых сообщений."
+    },
+    {
+      "source_id": 4,
+      "obtained_comments": 69
+    },
+    {
+      "source_id": 6,
+      "obtained_comments": 37
+    },
+    {
+      "source_id": 9,
+      "obtained_comments": 25,
+      "archive_snapshots_compared": 2
+    },
+    {
+      "source_id": 10,
+      "obtained_comments": 26
+    }
+  ],
+  "search_result": "В рассмотренном материале ранее опубликованной проверяемой расшифровки телефонного списка не обнаружено. Приоритет и отсутствие частных или утраченных решений не установлены."
+}

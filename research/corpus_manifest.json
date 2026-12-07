@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-07",
+  "notice": "Контрольные суммы исходных файлов, использованных при исследовании. Полные HTML-страницы и корпуса комментариев не распространяются этим репозиторием. Хеши JSON YouTube относятся к полученному производному корпусу, а не к ответу по video URL.",
+  "files": [
+    {
+      "filename": "discussiya_april2010.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20100410045636id_/http://discussiya.com:80/2009/05/12/may-nibiru/",
+      "format": "html",
+      "bytes": 543494,
+      "sha256": "31e01085e1f1dce7d9f9496d32e110d7441336919a95c4dec4ba0bf02da177f0",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_main201007.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20100715160229id_/http://discussiya.com:80/2009/05/12/may-nibiru/",
+      "format": "html",
+      "bytes": 101874,
+      "sha256": "349daac0bfeb142c153be35a4a709942d0e246cdd5d7321d4094f814f7ef05cf",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_2022.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20220119145205id_/http://discussiya.com/2009/05/12/may-nibiru/",
+      "format": "html",
+      "bytes": 108724,
+      "sha256": "86a3a89f83863e8141b8bfbf9d96a02a3c274aa1d65a5062e2ced24c17d7e07b",
+      "raw_copy_in_repository": false,
+      "url_provenance": "Recorded source URL from research history; not matched against the locally saved CDX subset."
+    },
+    {
+      "filename": "discussiya_page10.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20120126151611id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-10/",
+      "format": "html",
+      "bytes": 106590,
+      "sha256": "8f1c75236804a2cf75f7e2605e0ea7a518e7084afed6db826b2df342e1d9917a",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page24.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20110616155947id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-24/",
+      "format": "html",
+      "bytes": 104851,
+      "sha256": "ce30ac27fb8e56286804a29e3897d3b0d466d9e8615873f79181dc71fb0e2aad",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page25.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20110616155741id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-25/",
+      "format": "html",
+      "bytes": 111625,
+      "sha256": "6017b4d25e7f283bf3541a5df7160a8489018a31aa6253cfe003c1fcdffe1091",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page26.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20110616160201id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-26/",
+      "format": "html",
+      "bytes": 100887,
+      "sha256": "5ef49f04edc8bb7cadbd1f873c4a232fffcda99c5da7f0ba77e64ce0711099d4",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page27.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20110616155748id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-27/",
+      "format": "html",
+      "bytes": 103651,
+      "sha256": "678d3ced8e1b32762d2a6f1afbc9d80bf26b51fc69b934aa2a7eef45a8bec0cf",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page28.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20110616155957id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-28/",
+      "format": "html",
+      "bytes": 132921,
+      "sha256": "18e20e7a5e451a04bf33bef39333c27e438a8629ac698c08b302cd417b76cded",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page29.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20120915203754id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-29/",
+      "format": "html",
+      "bytes": 123553,
+      "sha256": "697f1cfd246cfe6792713f5f3633e57a5820d2dd359cde87476edbb767e9ab64",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page30.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20190821221452id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-30/",
+      "format": "html",
+      "bytes": 108372,
+      "sha256": "9a0e9242259735ffc9ab7d7f237bc0e8439b5726693526fa35aba1b1b0ba4597",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page31.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20190821201524id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-31/",
+      "format": "html",
+      "bytes": 106927,
+      "sha256": "a09525e59446b32a2d85756cac5034221814d1f9ddc5075090a891cb395eadc1",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page32.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20190821204137id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-32/",
+      "format": "html",
+      "bytes": 101334,
+      "sha256": "3e066996212262ab6af6d5a082c5d20ce285c69ee4505fbede102dd82e08263e",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page33.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20190821194134id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-33/",
+      "format": "html",
+      "bytes": 101844,
+      "sha256": "95a04f6e9f87559e86b4a28cbbbfdea6124b6a0ee7ba24962685e9ff97166d53",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page34.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20190821201353id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-34/",
+      "format": "html",
+      "bytes": 107702,
+      "sha256": "335b869aad1f107ad4245ccbfa8dc23b6d589db1ea3640dc682fd5b55de75093",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page35.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20190823090621id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-35/",
+      "format": "html",
+      "bytes": 110028,
+      "sha256": "da27d4d454508eae1add4c296ce6f8eec47368559eaa719b4f551e0a83e4795d",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page36.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20190821221051id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-36/",
+      "format": "html",
+      "bytes": 102346,
+      "sha256": "fdddd90ae5523a2ee536c49317afec89488ec19dbb4b884f48a4fc8c17cf8489",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page37.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20190821225735id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-37/",
+      "format": "html",
+      "bytes": 99178,
+      "sha256": "e5ce66207fbefd4c2bb4da378f8470f63b3329a3e45dd09fc9bea57fe5c1c80d",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page38.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20190821210922id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-38/",
+      "format": "html",
+      "bytes": 119517,
+      "sha256": "5db7122f9b9c2a98f1178731a51871ff8b722ae1ea83f97dd206d05ad58b8f98",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page7.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20120126152401id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-7/",
+      "format": "html",
+      "bytes": 152515,
+      "sha256": "2de9bfeaa2ca5553cf0b58390f152ce2190f841c3c2991c3d18892adf17e67ea",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page8.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20120126152425id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-8/",
+      "format": "html",
+      "bytes": 114230,
+      "sha256": "fe378d47d7e7b7f077f9e4d3404de7c3edbc63ae5c7281379938cae02846c31f",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "discussiya_page9.html",
+      "source_id": 8,
+      "source_url": "https://web.archive.org/web/20120126151127id_/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-9/",
+      "format": "html",
+      "bytes": 106558,
+      "sha256": "307e136c04e25dad6849c1fc04710e68d4afd37227a47e15dff433704a48fd83",
+      "raw_copy_in_repository": false,
+      "url_provenance": "SHA-1 local bytes = CDX digest; first matching archive record."
+    },
+    {
+      "filename": "dahr_archive_0.html",
+      "source_id": 9,
+      "source_url": "https://web.archive.org/web/20110528005813id_/http://blog.dahr.ru/?p=2533",
+      "format": "html",
+      "bytes": 86822,
+      "sha256": "050c4d6d48fb4ca0600c04c2eb5cfa7484c53f80b406658da867fc2fa1be8fa3",
+      "raw_copy_in_repository": false,
+      "url_provenance": "Recorded source URL from research history."
+    },
+    {
+      "filename": "dahr_archive_1.html",
+      "source_id": 9,
+      "source_url": "https://web.archive.org/web/20170805062436id_/http://blog.dahr.ru/?p=2533",
+      "format": "html",
+      "bytes": 102558,
+      "sha256": "c889d72c714728cd1880cd6076ea6c58c9cf40ad884ed68d110b8852d17e93df",
+      "raw_copy_in_repository": false,
+      "url_provenance": "Recorded source URL from research history."
+    },
+    {
+      "filename": "habr.html",
+      "source_id": 3,
+      "source_url": "https://habr.com/ru/articles/87736/comments/",
+      "format": "html",
+      "bytes": 674021,
+      "sha256": "beb068de37981c8d51186d6d1efd87a86334ab9019aada37914cb04251027d46",
+      "raw_copy_in_repository": false
+    },
+    {
+      "filename": "exler.html",
+      "source_id": 4,
+      "source_url": "https://exler.fit/blog/poslanie-ot-inoplanetyan.htm",
+      "format": "html",
+      "bytes": 277369,
+      "sha256": "ec41559fb61f27bb70dfaca26c5220b68b182c0f1eec6f6f0b1c4fe0a731a63b",
+      "raw_copy_in_repository": false
+    },
+    {
+      "filename": "RirqnBUQTEU.combined_comments.json",
+      "source_id": 1,
+      "source_url": "https://www.youtube.com/watch?v=RirqnBUQTEU",
+      "format": "derived_comment_json",
+      "bytes": 476177,
+      "sha256": "70b77874d915cca37bef92b1dec6d9d8ca2862a1dd87cb396a43a2b5f306ffc9",
+      "raw_copy_in_repository": false
+    },
+    {
+      "filename": "ilF5AAf41s0.all_comments.json",
+      "source_id": 7,
+      "source_url": "https://www.youtube.com/watch?v=ilF5AAf41s0",
+      "format": "derived_comment_json",
+      "bytes": 21045,
+      "sha256": "aee35d70fe897dbe51aa7ee5386b293187369949a92a3b99f5f474ff16457baa",
+      "raw_copy_in_repository": false
+    },
+    {
+      "filename": "kriptograf_pismo.jpg",
+      "source_id": 2,
+      "source_url": "https://vimana.su/upload/image/kriptograf_pismo.jpg",
+      "format": "jpeg",
+      "bytes": 16804,
+      "sha256": "042ae26cfb3228a813911153e5e3abb11b3bae983639daff774721cd7c8d4ce3",
+      "raw_copy_in_repository": true,
+      "note": "Иллюстрация включается в article/figures; конкретное имя файла указано в описании материалов репозитория."
+    },
+    {
+      "filename": "kriptograf_pismo2.jpg",
+      "source_id": 2,
+      "source_url": "https://vimana.su/upload/image/kriptograf_pismo2.jpg",
+      "format": "jpeg",
+      "bytes": 22730,
+      "sha256": "b3ec04588a7c5943ebd893ce6bdc7b4d4c61bb95e5691d83eccae336f65a3dc6",
+      "raw_copy_in_repository": true,
+      "note": "Иллюстрация включается в article/figures; конкретное имя файла указано в описании материалов репозитория."
+    }
+  ]
+}

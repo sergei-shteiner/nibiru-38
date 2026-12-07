@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "scope": "Manually transcribed visible glyphs; original file and printer state are unavailable.",
+  "model": {
+    "glyph_encoding": "cp437",
+    "result_encoding": "cp1251",
+    "ascii_input_range": [
+      "0x23",
+      "0x7F"
+    ],
+    "ascii_shift": -3,
+    "cyrillic_input_range": [
+      "0x9A",
+      "0xD9"
+    ],
+    "cyrillic_shift": 38,
+    "layout_bytes_preserved": [
+      "0x0A",
+      "0x0D"
+    ],
+    "unobserved_extension": "The Cyrillic lower bound 0x9A and all unobserved characters are model extensions, not new readings of the image."
+  },
+  "main_shift_analysis": {
+    "assumption": "all non-ASCII bytes map into CP1251 C0..FF by one integer shift, without wraparound",
+    "non_layout_characters": 149,
+    "unique_non_layout_characters": 40,
+    "non_ascii_characters": 92,
+    "min_non_ascii_byte": "0x9B",
+    "max_non_ascii_byte": "0xD9",
+    "shift_lower_bound": 37,
+    "shift_upper_bound": 38,
+    "candidate_shifts": [
+      37,
+      38
+    ],
+    "candidate_headers": {
+      "37": "Сдкдунм гнбдпзю",
+      "38": "Телефон доверия"
+    }
+  },
+  "corpora": {
+    "main": {
+      "lines": 7,
+      "non_layout_characters": 149,
+      "raw_utf8_sha256": "632fb5a0c3185b54ebfc04e9d302ef0324c1e40acc131f1e4e389de06707916e",
+      "decoded_utf8_sha256": "3f7ef87256ce10d27177b5fda792c2084e144de0face097d159bae9b07087bbe",
+      "decoded_matches_checked_text": true,
+      "inverse_matches_transcription": true
+    },
+    "additional": {
+      "lines": 3,
+      "non_layout_characters": 105,
+      "raw_utf8_sha256": "c86a0d210f7f29e9b80b0b931b3c238a7ff5f8d9ff026760c3484ad46c198989",
+      "decoded_utf8_sha256": "e494b950f1db45987ece8714f270a2724b83931ce6d798690d2ac41d05beee95",
+      "decoded_matches_checked_text": true,
+      "inverse_matches_transcription": true
+    }
+  },
+  "mapping_scope": "40 distinct non-layout glyphs in main.raw.txt only",
+  "additional_scope": "Three confidently transcribed lines; not the entire additional image."
+}

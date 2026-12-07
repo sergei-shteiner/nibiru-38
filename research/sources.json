@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "accessed_on": "2026-12-07",
+  "source_count": 20,
+  "sources": [
+    {
+      "id": 1,
+      "bibliographic_record": "**РЕН-ТВ.** «Фантастика под грифом Секретно: НЛО из принтера». Видеофрагмент, опубликованный каналом Sandemser. YouTube, март 2010. Метаданные загрузки: 15.03.2010, 18:17:30 UTC−07:00; тот же момент — 16.03.2010, 01:17:30 UTC. [Видеокопия и комментарии](https://www.youtube.com/watch?v=RirqnBUQTEU). [Комментарий @valerka32](https://www.youtube.com/watch?v=RirqnBUQTEU&lc=Ugw_wZLB0UaYkohQ3LJ4AaABAg).",
+      "type": "video_and_discussion",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Видеокопия и комментарии",
+          "url": "https://www.youtube.com/watch?v=RirqnBUQTEU"
+        },
+        {
+          "label": "Комментарий @valerka32",
+          "url": "https://www.youtube.com/watch?v=RirqnBUQTEU&lc=Ugw_wZLB0UaYkohQ3LJ4AaABAg"
+        }
+      ],
+      "research_use_and_limits": "Телевизионный фрагмент и основная ветка комментариев. Дата загрузки не устанавливает дату эфира."
+    },
+    {
+      "id": 2,
+      "bibliographic_record": "**werevirus.** Фантастика под грифом «Секретно»: НЛО. Они возвращаются // Vimana.su. 16.10.2011. [Статья и кадры](https://vimana.su/read/169/); [основной кадр](https://vimana.su/upload/image/kriptograf_pismo.jpg); [дополнительный кадр](https://vimana.su/upload/image/kriptograf_pismo2.jpg).",
+      "type": "image_source_and_discussion",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Статья и кадры",
+          "url": "https://vimana.su/read/169/"
+        },
+        {
+          "label": "основной кадр",
+          "url": "https://vimana.su/upload/image/kriptograf_pismo.jpg"
+        },
+        {
+          "label": "дополнительный кадр",
+          "url": "https://vimana.su/upload/image/kriptograf_pismo2.jpg"
+        }
+      ],
+      "research_use_and_limits": "Два кадра распечатки. Прежняя публикация узнаёт компьютерную псевдографику, но не приводит чтения телефонного списка."
+    },
+    {
+      "id": 3,
+      "bibliographic_record": "**hTLK.** ASCII глазами обывателей // Хабр. 16.03.2010. [Публикация и обсуждение](https://habr.com/ru/articles/87736/comments/).",
+      "type": "discussion",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Публикация и обсуждение",
+          "url": "https://habr.com/ru/articles/87736/comments/"
+        }
+      ],
+      "research_use_and_limits": "Ранняя дискуссия о компьютерной природе глифов; часть комментариев удалена."
+    },
+    {
+      "id": 4,
+      "bibliographic_record": "**Экслер А.** Послание от инопланетян // Блог Алекса Экслера. 16.03.2010. [Публикация и обсуждение](https://exler.fit/blog/poslanie-ot-inoplanetyan.htm).",
+      "type": "discussion",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Публикация и обсуждение",
+          "url": "https://exler.fit/blog/poslanie-ot-inoplanetyan.htm"
+        }
+      ],
+      "research_use_and_limits": "Шуточный текст с испорченной кодировкой в самой записи не является расшифровкой распечатки."
+    },
+    {
+      "id": 5,
+      "bibliographic_record": "**cvs-255.** раскодируйте ;) // Linux.org.ru. Talks. 20.01.2013. [Первая страница](https://www.linux.org.ru/forum/talks/8742525); [продолжение](https://www.linux.org.ru/forum/talks/8742525/page1).",
+      "type": "technical_attempt",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Первая страница",
+          "url": "https://www.linux.org.ru/forum/talks/8742525"
+        },
+        {
+          "label": "продолжение",
+          "url": "https://www.linux.org.ru/forum/talks/8742525/page1"
+        }
+      ],
+      "research_use_and_limits": "CP437, ручная транскрипция, предположения о пробеле и дополнительном сдвиге. Проверяемого телефонного списка нет."
+    },
+    {
+      "id": 6,
+      "bibliographic_record": "**d_fomenok.** Говнокод № 23396 — Си // Говнокод.ру. 09.10.2017. Комментарии **SemaReal** и **inkanus-gray** от 12.10.2017. [Обсуждение](https://govnokod.ru/23396).",
+      "type": "technical_attempt",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Обсуждение",
+          "url": "https://govnokod.ru/23396"
+        }
+      ],
+      "research_use_and_limits": "Ручная запись байтов и неуспешная попытка прочитать их в CP1251 и UTF-8. Пост датирован 9 октября, интересующие комментарии — 12 октября 2017 года."
+    },
+    {
+      "id": 7,
+      "bibliographic_record": "**РЕН-ТВ.** Послание с планеты Нибиру. Видеокопия, опубликованная каналом Nikolai Kolesnik. YouTube. 24.07.2013. [Видео и комментарии](https://www.youtube.com/watch?v=ilF5AAf41s0).",
+      "type": "video_and_discussion",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Видео и комментарии",
+          "url": "https://www.youtube.com/watch?v=ilF5AAf41s0"
+        }
+      ],
+      "research_use_and_limits": "Поздняя видеокопия; получено 58 комментариев и ответов."
+    },
+    {
+      "id": 8,
+      "bibliographic_record": "**Мы все же увидим Нибиру?** // Дискуссия. 12.05.2009. [Архивная копия от 10.04.2010](https://web.archive.org/web/20100410045636/http://discussiya.com:80/2009/05/12/may-nibiru/); [комментарий Елены от 18.03.2010](https://web.archive.org/web/20120126152425/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-8/#comment-70675); [поздняя копия со счётчиком обсуждения](https://web.archive.org/web/20220119145205/http://discussiya.com/2009/05/12/may-nibiru/).",
+      "type": "archived_discussion",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Архивная копия от 10.04.2010",
+          "url": "https://web.archive.org/web/20100410045636/http://discussiya.com:80/2009/05/12/may-nibiru/"
+        },
+        {
+          "label": "комментарий Елены от 18.03.2010",
+          "url": "https://web.archive.org/web/20120126152425/http://discussiya.com:80/2009/05/12/may-nibiru/comment-page-8/#comment-70675"
+        },
+        {
+          "label": "поздняя копия со счётчиком обсуждения",
+          "url": "https://web.archive.org/web/20220119145205/http://discussiya.com/2009/05/12/may-nibiru/"
+        }
+      ],
+      "research_use_and_limits": "1326 уникальных comment-ID в объединении полученных архивных страниц; исторический счётчик 1938. Оставшиеся 612 не получены."
+    },
+    {
+      "id": 9,
+      "bibliographic_record": "**Кузьмичёв Д. А.** Ох тыж, сканировать на принтер свою дочь! // Личный блог. 16.03.2010. Комментарий **Hopeless Sinner** от 17.03.2010. [Архивная копия 2011 года с комментарием](https://web.archive.org/web/20110528005813/http://blog.dahr.ru/?p=2533#comment-879793); [копия 2017 года](https://web.archive.org/web/20170805062436/http://blog.dahr.ru/?p=2533).",
+      "type": "archived_discussion",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Архивная копия 2011 года с комментарием",
+          "url": "https://web.archive.org/web/20110528005813/http://blog.dahr.ru/?p=2533#comment-879793"
+        },
+        {
+          "label": "копия 2017 года",
+          "url": "https://web.archive.org/web/20170805062436/http://blog.dahr.ru/?p=2533"
+        }
+      ],
+      "research_use_and_limits": "25 комментариев. Hopeless Sinner оставил транскрипцию без алгоритма или явного прочтения; это не доказывает предшествующую расшифровку."
+    },
+    {
+      "id": 10,
+      "bibliographic_record": "**Послание от инопланетян.** Prikol.ru. 17.03.2010. [Публикация и обсуждение](https://www.prikol.ru/2010/03/17/poslanie-ot-inoplanetyan/).",
+      "type": "discussion",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Публикация и обсуждение",
+          "url": "https://www.prikol.ru/2010/03/17/poslanie-ot-inoplanetyan/"
+        }
+      ],
+      "research_use_and_limits": "26 комментариев и ответов; проверяемого решения не обнаружено."
+    },
+    {
+      "id": 11,
+      "bibliographic_record": "**Исследование и анализ содержимого неизвестной карты памяти.** Комментарий **ababo** от 03.08.2022 и ответы // Хабр. [Обсуждение](https://habr.com/ru/articles/680518/comments/).",
+      "type": "later_reference",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Обсуждение",
+          "url": "https://habr.com/ru/articles/680518/comments/"
+        }
+      ],
+      "research_use_and_limits": "Поздняя отсылка к ролику, без восстановленного текста."
+    },
+    {
+      "id": 12,
+      "bibliographic_record": "**Исследователь обнаружил в коде прошивки Kingston KC2000 (M.2 NVMe SSD) текст песни The Scientist группы Coldplay.** Комментарий **EShin** от 14.05.2023 // Хабр. [Обсуждение](https://habr.com/ru/articles/734866/comments/).",
+      "type": "later_reference",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Обсуждение",
+          "url": "https://habr.com/ru/articles/734866/comments/"
+        }
+      ],
+      "research_use_and_limits": "Поздняя отсылка к ролику, без восстановленного текста."
+    },
+    {
+      "id": 13,
+      "bibliographic_record": "**Microsoft.** cp437_DOSLatinUS to Unicode table. Version 2.00. 24.04.1996. Архив Unicode Consortium. [Таблица CP437](https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/PC/CP437.TXT).",
+      "type": "character_mapping",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Таблица CP437",
+          "url": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/PC/CP437.TXT"
+        }
+      ],
+      "research_use_and_limits": "Официальная таблица соответствия CP437 и Unicode: способ числового представления наблюдаемых глифов."
+    },
+    {
+      "id": 14,
+      "bibliographic_record": "**Microsoft.** cp1251 to Unicode table. Version 2.01. 15.04.1998. Архив Unicode Consortium. [Таблица Windows-1251](https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1251.TXT).",
+      "type": "character_mapping",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Таблица Windows-1251",
+          "url": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1251.TXT"
+        }
+      ],
+      "research_use_and_limits": "Официальная таблица Windows-1251: значения русских букв, используемые при проверке преобразования."
+    },
+    {
+      "id": 15,
+      "bibliographic_record": "**Общественные организации, работающие в сфере психического здоровья.** Аргументы и факты. 27.10.1999. [Архивная публикация](https://archive.aif.ru/archive/1672893).",
+      "type": "historical_directory",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Архивная публикация",
+          "url": "https://archive.aif.ru/archive/1672893"
+        }
+      ],
+      "research_use_and_limits": "Независимо подтверждает 265-26-72 как детский телефон доверия и 205-05-50 как телефон доверия психоневрологического диспансера; формулировка длинной строки не дословна."
+    },
+    {
+      "id": 16,
+      "bibliographic_record": "**Кузнецов С.** НасНет: выпуск 15 // Русский журнал. 23.08.2000. [Сохранённая копия в архиве RIMA](https://rima.media/document/02vRgxpsj6R8iG9Lwn6SqN-2000-08-23-russ-641133-sergei-kuznetsov-nasnet-vypusk-15).",
+      "type": "historical_publication",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Сохранённая копия в архиве RIMA",
+          "url": "https://rima.media/document/02vRgxpsj6R8iG9Lwn6SqN-2000-08-23-russ-641133-sergei-kuznetsov-nasnet-vypusk-15"
+        }
+      ],
+      "research_use_and_limits": "Независимо подтверждает номер ФСБ 224-35-00."
+    },
+    {
+      "id": 17,
+      "bibliographic_record": "**Санитарно-эпидемиологический консультационный центр им. Ф. Ф. Эрисмана.** Неотложная медицинская помощь. Без даты. [Справочная страница](https://www.erisman.ru/neotl_skoraya/).",
+      "type": "undated_directory",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Справочная страница",
+          "url": "https://www.erisman.ru/neotl_skoraya/"
+        }
+      ],
+      "research_use_and_limits": "Подтверждает сочетание «Открытая линия по СПИДу» и 216-65-94. Дата публикации не установлена."
+    },
+    {
+      "id": 18,
+      "bibliographic_record": "**Буланова О. Е., Буланова А. К., сост.** В помощь свидетелю / под ред. М. В. Яншиной, А. Е. Кошкина. Москва, 2008. С. 63. [Электронная копия брошюры](https://fondpp.org/storage/2015/01/svidetel_book1.pdf).",
+      "type": "historical_publication",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Электронная копия брошюры",
+          "url": "https://fondpp.org/storage/2015/01/svidetel_book1.pdf"
+        }
+      ],
+      "research_use_and_limits": "Печатная страница 63 (страница PDF 65, индекс 64) подтверждает номера 401-90-11 и 401-99-82 как телефоны ЦВСНП. Это не дословное подтверждение подписи о заблудившихся детях."
+    },
+    {
+      "id": 19,
+      "bibliographic_record": "**Список государственных наркологических учреждений.** Screen.ru. Без даты. [Страница](https://screen.ru/narkom/may2002/narcohelp.htm); [проверенная архивная копия от 24.10.2007](https://web.archive.org/web/20071024120045id_/http://www.screen.ru:80/narkom/may2002/narcohelp.htm).",
+      "type": "archived_directory",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Страница",
+          "url": "https://screen.ru/narkom/may2002/narcohelp.htm"
+        },
+        {
+          "label": "проверенная архивная копия от 24.10.2007",
+          "url": "https://web.archive.org/web/20071024120045id_/http://www.screen.ru:80/narkom/may2002/narcohelp.htm"
+        }
+      ],
+      "research_use_and_limits": "Архивный снимок от 24 октября 2007 года подтверждает 216-65-94. Дата 2002 из пути URL не принимается за дату публикации."
+    },
+    {
+      "id": 20,
+      "bibliographic_record": "**Beinecke Rare Book and Manuscript Library, Yale University.** The Beinecke Cipher (Voynich) Manuscript. [Описание рукописи](https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript).",
+      "type": "manuscript_catalog",
+      "accessed_on": "2026-12-07",
+      "links": [
+        {
+          "label": "Описание рукописи",
+          "url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
+        }
+      ],
+      "research_use_and_limits": "Описание манускрипта Войнича для сравнения во введении. Не является источником расшифровки распечатки или доказательством равной известности двух объектов."
+    }
+  ]
+}
